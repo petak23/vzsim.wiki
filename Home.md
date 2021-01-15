@@ -1,0 +1,1 @@
+Vitajte na stránke
