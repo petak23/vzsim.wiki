@@ -1,3 +1,25 @@
+|Kľúč|xs|y   |c0  |c1  |c2  |c3  |dl  |n0  |n1  |sm   |sl|odk|
+|----|--|----|----|----|----|----|----|----|----|-----|--|---|
+|UB  |xs|    |c   |    |    |    |dl  |pp  |vú  |     |  |odk|
+|MB  |xs|pts |c   |    |cts |    |dl  |pp  |vú  |zast.|  |odk|
+|KB  |xs|pts |c   |cts |czb |pr_v|dl  |pp  |vú  |sts  |  |odk|
+|UO  |xs|    |c   |    |    |    |    |cs1 |cs2 |po   |  |   | 
+|MO  |xs|    |c   |    |    |    |    |cs1 |cs2 |po   |  |   |
+|NH  |xs|crc |csn |cpn |czb |ckc |vmax|    |    |sm   |po|   |
+|NE  |xs|crc |csn |cpn |    |ckc |    |    |    |sm   |po|   |
+|UP  |xs|    |cs1 |cs2 |    |T1  |dl  |    |vú  |sm   |  |odk|
+|MP  |xs|pts |cs1 |cs2 |cts |T1  |dl  |    |vú  |sm   |  |odk|
+|MA  |xs|pts |prs |vyst|cts |    |dl  |pp  |vú  |sm+z |  |odk|
+|MR  |xs|pts |    |    |cts |    |dl  |pp  |vú  |zast.|  |odk|
+|KS  |xs|stav|kk  |csv |csb |pr_v|dl  |no  |vú  |n    |  |odk|
+|UU  |xs|    |c   |    |    |    |    |    |    |kn   |  |   |
+|VN  |xs|    |c1  |c2  |    |    |dl  |v2  |v1  |pol  |  |odk|
+|VK  |xs|    |c1  |c2  |c3  |c4  |dl  |v2,4|v1,3|pol  |  |odk|
+|ZB  |xs|    |vl1 |vl2 |vl3 |ca_v|czbp|cs1 |cs2 |smr  |  |   |
+|TS  |xs|    |    |    |VT  |pr_v|blok|pAB |vid |sm   |  |   |
+|SB  |xs|    |sm1 |sm2 |sm3 |sm4 |    |tmin|pts |sm   |  |   |
+|MZ  |xs|pts |cts |    |czb |    |dlfi|typ |csb |sm   |  |   |
+
 ### **UB** – nerozvetvený úsek, v stanici na ktorom nekončí žiadna cesta
 - c – cesta-3x4bity
 - dl – dĺžka úseku
