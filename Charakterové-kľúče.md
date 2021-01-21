@@ -51,10 +51,10 @@
 - c – cesta (len 1 znak – smer na ktorí sa pripája)
 - kn – príznak „koncového“ návestidla ( 1 – je )
 
-### **NH,ND,NE,NK** – návestidlá vchodové, odchodové(cestové), zriaďovacie, koncové
+### **NH, NE** – návestidlo hlavné, zriaďovacie
 - csn – odkaz v smere návestidla
 - cpn – odkaz proti smeru návestidla
-- czb – číslo ZB, pre ND cis. stan koľ. KS
+- czb – číslo ZB, pre odchodové číslo staničnej koľaje KS
 - ckc – číslo konca cesty
 - crc – dĺžka rušenia cesty
 - vmax – max. rýchlosť pre danú vl. cestu. Ak neobmedz.=255
