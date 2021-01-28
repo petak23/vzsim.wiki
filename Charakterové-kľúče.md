@@ -5,8 +5,8 @@
 |KB  |xs|pts |c   |cts |czb |pr_v|dl  |pp  |vú  |sts  |  |odk|
 |UO  |xs|    |c   |    |    |    |    |cs1 |cs2 |po   |  |   | 
 |MO  |xs|    |c   |    |    |    |    |cs1 |cs2 |po   |  |   |
-|[NH](https://github.com/petak23/vzsim/wiki/Charakterov%C3%A9-k%C4%BE%C3%BA%C4%8De#nh-ne--n%C3%A1vestidlo-hlavn%C3%A9-zria%C4%8Fovacie)  |xs|crc |csn |cpn |czb |ckc |vmax|typ |    |sm   |po|   |
-|[NE](https://github.com/petak23/vzsim/wiki/Charakterov%C3%A9-k%C4%BE%C3%BA%C4%8De#nh-ne--n%C3%A1vestidlo-hlavn%C3%A9-zria%C4%8Fovacie)  |xs|crc |csn |cpn |    |ckc |    |    |    |sm   |po|   |
+|[NH](https://github.com/petak23/vzsim/wiki/N%C3%A1vestidl%C3%A1)  |xs|crc |csn |cpn |czb |ckc |vmax|typ |    |sm   |po|   |
+|[NE](https://github.com/petak23/vzsim/wiki/N%C3%A1vestidl%C3%A1)  |xs|crc |csn |cpn |    |ckc |    |    |    |sm   |po|   |
 |UP  |xs|    |cs1 |cs2 |    |T1  |dl  |    |vú  |sm   |  |odk|
 |MP  |xs|pts |cs1 |cs2 |cts |T1  |dl  |    |vú  |sm   |  |odk|
 |MA  |xs|pts |prs |vyst|cts |    |dl  |pp  |vú  |sm+z |  |odk|
@@ -52,16 +52,7 @@
 - kn – príznak „koncového“ návestidla ( 1 – je )
 
 ### **NH, NE** – návestidlo hlavné, zriaďovacie
-- csn – odkaz v smere návestidla
-- cpn – odkaz proti smeru návestidla
-- czb – číslo ZB, pre odchodové číslo staničnej koľaje KS
-- ckc – číslo konca cesty
-- crc – dĺžka rušenia cesty
-- typ – typ cesty
-- vmax – max. rýchlosť pre danú vl. cestu. Ak neobmedzená = 255
-- sviet – či má dané náv. svietiť pre danú cestu
-- sm – smer návestidla `|-r|-r|-r|-r|PV|Pr|s2|s1| ([s2,s1] = 1-> ; 2<- | Pr = 1 Pr, ak 0 PrAB | PV = 1 ak je náv. len pre vlaky | -r - rezerva)` 
-- po – použité pri posune
+ [informácie tu](https://github.com/petak23/vzsim/wiki/N%C3%A1vestidl%C3%A1)
 
 ### **MR** – úsek so samostatnou predzvesťou
 - cvn – odkaz na vchod. náv.
