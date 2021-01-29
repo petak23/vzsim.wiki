@@ -1,8 +1,8 @@
 |Kľúč|xs|y   |c[0]|c[1]|c[2]|c[3]|dl  |n[0]|n[1]|sm   |sl|odk|
 |----|--|----|----|----|----|----|----|----|----|-----|--|---|
-|UB  |xs|    |c   |    |    |    |dl  |pp  |vú  |     |  |odk|
-|MB  |xs|pts |c   |    |cts |    |dl  |pp  |vú  |zast.|  |odk|
-|KB  |xs|pts |c   |cts |czb |pr_v|dl  |pp  |vú  |sts  |  |odk|
+|[UB](https://github.com/petak23/vzsim/wiki/Charakterov%C3%A9-k%C4%BE%C3%BA%C4%8De#ub--nerozvetven%C3%BD-%C3%BAsek-vstanici-na-ktorom-nekon%C4%8D%C3%AD-%C5%BEiadna-cesta)  |xs|    |c   |    |    |    |dl  |pp  |vú  |     |  |odk|
+|[MB](https://github.com/petak23/vzsim/wiki/Charakterov%C3%A9-k%C4%BE%C3%BA%C4%8De#mb--ako-ub-ale-v-medzistani%C4%8Dnom-%C3%BAseku)  |xs|pts |c   |    |cts |    |dl  |pp  |vú  |zast.|  |odk|
+|[KB](https://github.com/petak23/vzsim/wiki/Charakterov%C3%A9-k%C4%BE%C3%BA%C4%8De#kb--ako-ub-ale-kon%C4%8D%C3%AD-vl-cesta-v-stanici)  |xs|pts |c   |cts |czb |pr_v|dl  |pp  |vú  |sts  |  |odk|
 |UO  |xs|    |c   |    |    |    |    |cs1 |cs2 |po   |  |   | 
 |MO  |xs|    |c   |    |    |    |    |cs1 |cs2 |po   |  |   |
 |[NH](https://github.com/petak23/vzsim/wiki/N%C3%A1vestidl%C3%A1)  |xs|crc |csn |cpn |czb |ckc |vmax|typ |    |sm   |po|   |
