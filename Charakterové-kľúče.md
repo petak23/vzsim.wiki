@@ -1,4 +1,4 @@
-|Kľúč|xs|y   |c0  |c1  |c2  |c3  |dl  |n0  |n1  |sm   |sl|odk|
+|Kľúč|xs|y   |c[0]|c[1]|c[2]|c[3]|dl  |n[0]|n[1]|sm   |sl|odk|
 |----|--|----|----|----|----|----|----|----|----|-----|--|---|
 |UB  |xs|    |c   |    |    |    |dl  |pp  |vú  |     |  |odk|
 |MB  |xs|pts |c   |    |cts |    |dl  |pp  |vú  |zast.|  |odk|
@@ -13,8 +13,8 @@
 |MR  |xs|pts |    |    |cts |    |dl  |pp  |vú  |zast.|  |odk|
 |KS  |xs|stav|kk  |csv |csb |pr_v|dl  |no  |vú  |n    |  |odk|
 |UU  |xs|    |c   |    |    |    |    |    |    |kn   |  |   |
-|VN  |xs|    |c1  |c2  |    |    |dl  |v2  |v1  |pol  |  |odk|
-|VK  |xs|    |c1  |c2  |c3  |c4  |dl  |v2,4|v1,3|pol  |  |odk|
+|[VN](https://github.com/petak23/vzsim/wiki/V%C3%BDhybky)  |xs|    |c1  |c2  |    |    |dl  |v2  |v1  |pol  |  |odk|
+|[VK](https://github.com/petak23/vzsim/wiki/V%C3%BDhybky)  |xs|    |c1  |c2  |c3  |c4  |dl  |v2,4|v1,3|pol  |  |odk|
 |ZB  |xs|    |vl1 |vl2 |vl3 |ca_v|czbp|cs1 |cs2 |smr  |  |   |
 |TS  |xs|    |    |    |VT  |pr_v|blok|pAB |vid |sm   |  |   |
 |SB  |xs|    |sm1 |sm2 |sm3 |sm4 |    |tmin|pts |sm   |  |   |
@@ -72,12 +72,7 @@
 - stav – stav vlaku na kolaji 1 - stojí a nemusí, 2 - stojí a má, 3 - pripr. na odchod
 
 ### **VN,VK** – výhybky
-- c1 – 4 – cesty bit 0-11 3x4bity cesta, 12-15 odvr. cesta, 16-28 č. odvratnej výh.
-- dl – dĺžka úseku
-- v1, v1,3 – rýchlosť pre cestu 1 resp. 3
-- v2, v2,4 – rýchlosť pre cestu 2 resp. 4
-- odk – väzba na odkazy ( ak áno cislo cesty)
-- pol – poloha výhybky bit 0,1 cesta 1 al. 2; 2,3 cesta 3 al.4; 4,5 ak=1 záver cesta (1 al.2),(3 al.4)
+ [informácie tu](https://github.com/petak23/vzsim/wiki/V%C3%BDhybky)
 
 ### **TS** – traťový súhlas
 - VT – voľnosť trate
