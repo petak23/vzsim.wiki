@@ -5,7 +5,7 @@
 
 ### **VN,VK** – výhybky
 - **c[0]...c[3]** (_c1...c4_) – cesty: bit 0-11 3x4 bity cesta podľa num. klávesnice, 12-15 odvratná cesta, 16-28 č. odvratnej výh.
-- **c[3]** - (_sv_) - spolupracujúca výhybka jej čs
+- **c[2]** - (_sv_) - spolupracujúca výhybka jej čs
 - **dl** – dĺžka úseku
 - **n[0]** (_v1, v1,3_) – rýchlosť pre cestu 1 resp. 3
 - **n[0]** (_v2, v2,4_) – rýchlosť pre cestu 2 resp. 4
