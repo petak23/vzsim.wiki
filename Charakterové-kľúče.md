@@ -11,7 +11,7 @@
 |MP  |xs|pts |cs1 |cs2 |cts |T1  |dl  |    |vú  |sm   |  |odk|
 |MA  |xs|pts |prs |vyst|cts |    |dl  |pp  |vú  |sm+z |  |odk|
 |MR  |xs|pts |    |    |cts |    |dl  |pp  |vú  |zast.|  |odk|
-|KS  |xs|stav|kk  |csv |csb |pr_v|dl  |no  |vú  |n    |  |odk|
+|[KS](https://github.com/petak23/vzsim/wiki/Stani%C4%8Dn%C3%A1-ko%C4%BEaj)  |xs|stav|kk  |csv |csb |pr_v|dl  |no  |vú  |n    |  |odk|
 |UU  |xs|    |c   |    |    |    |    |    |    |kn   |  |   |
 |[VN](https://github.com/petak23/vzsim/wiki/V%C3%BDhybky)  |xs|    |c1  |c2  |sv  |    |dl  |v2  |v1  |pol  |  |odk|
 |ZB  |xs|    |vl1 |vl2 |vl3 |ca_v|czbp|cs1 |cs2 |smr  |  |   |
@@ -50,8 +50,7 @@
 - c – cesta (len 1 znak – smer na ktorí sa pripája)
 - kn – príznak „koncového“ návestidla ( 1 – je )
 
-### **NH, NE** – návestidlo hlavné, zriaďovacie
- [informácie tu](https://github.com/petak23/vzsim/wiki/N%C3%A1vestidl%C3%A1)
+### [**NH, NE** – návestidlo hlavné, zriaďovacie](https://github.com/petak23/vzsim/wiki/N%C3%A1vestidl%C3%A1)
 
 ### **MR** – úsek so samostatnou predzvesťou
 - cvn – odkaz na vchod. náv.
@@ -59,19 +58,9 @@
 - vú – vmax úseku
 - pts,cts,pp,zast. – ako MB
 
-### **KS** – staničná koľaj
-- n – nástupište (xx – hore, dole dať 1 inak 0 – najn. 2 bity)
-- csb – poloha staničnej budovy
-- kk – bočné dĺžky (smer 1 - horné 4bity a smer 2 - dolné 4 bity )
-- dl – dĺžka koľaje
-- no – číslo koľaje
-- vú – vmax úseku
-- odk – väzba na odkazy ( 1 – áno )
-- csv – čis. stanice vlaku, ktorý zastavuje.
-- stav – stav vlaku na kolaji 1 - stojí a nemusí, 2 - stojí a má, 3 - pripr. na odchod
+### [**KS** – staničná koľaj](https://github.com/petak23/vzsim/wiki/Stani%C4%8Dn%C3%A1-ko%C4%BEaj)
 
-### **VN** – výhybky
- [informácie tu](https://github.com/petak23/vzsim/wiki/V%C3%BDhybky)
+### [**VN** – výhybky](https://github.com/petak23/vzsim/wiki/V%C3%BDhybky)
 
 ### **TS** – traťový súhlas
 - VT – voľnosť trate
