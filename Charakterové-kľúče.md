@@ -13,8 +13,7 @@
 |MR  |xs|pts |    |    |cts |    |dl  |pp  |vú  |zast.|  |odk|
 |KS  |xs|stav|kk  |csv |csb |pr_v|dl  |no  |vú  |n    |  |odk|
 |UU  |xs|    |c   |    |    |    |    |    |    |kn   |  |   |
-|[VN](https://github.com/petak23/vzsim/wiki/V%C3%BDhybky)  |xs|    |c1  |c2  |    |    |dl  |v2  |v1  |pol  |  |odk|
-|[VK](https://github.com/petak23/vzsim/wiki/V%C3%BDhybky)  |xs|    |c1  |c2  |c3  |c4  |dl  |v2,4|v1,3|pol  |  |odk|
+|[VN](https://github.com/petak23/vzsim/wiki/V%C3%BDhybky)  |xs|    |c1  |c2  |sv  |    |dl  |v2  |v1  |pol  |  |odk|
 |ZB  |xs|    |vl1 |vl2 |vl3 |ca_v|czbp|cs1 |cs2 |smr  |  |   |
 |TS  |xs|    |    |    |VT  |pr_v|blok|pAB |vid |sm   |  |   |
 |SB  |xs|    |sm1 |sm2 |sm3 |sm4 |    |tmin|pts |sm   |  |   |
