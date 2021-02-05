@@ -70,7 +70,7 @@
 - csv – čis. stanice vlaku, ktorý zastavuje.
 - stav – stav vlaku na kolaji 1 - stojí a nemusí, 2 - stojí a má, 3 - pripr. na odchod
 
-### **VN,VK** – výhybky
+### **VN** – výhybky
  [informácie tu](https://github.com/petak23/vzsim/wiki/V%C3%BDhybky)
 
 ### **TS** – traťový súhlas
