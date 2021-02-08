@@ -8,5 +8,5 @@
 - **dl** – dĺžka úseku
 - **n[1]** (_v1_) – rýchlosť pre cestu 1
 - **n[0]** (_v2_) – rýchlosť pre cestu 2
-- **odk** – väzba na odkazy ( ak áno cislo cesty)
+- **odk** – väzba na odkazy. Ak áno bit 0 = 1 pre cestu 1; bit 1 = 1 pre cestu 2. Ak pre obe tak obe = 1.
 - **sm** (_pol_) – poloha výhybky: bit 0,1 cesta 1 al. 2; bit 4 = 1 záver cesty
