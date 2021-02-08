@@ -1,4 +1,23 @@
-Vitajte na stránke
+Vitajte na stránke dokumentácie k simulátoru zabezpečovacieho zariadenia
+
+# VZsim 
+
+Táto stránka tvorí rozcestník k ďalším stránkam a preto je tu:
 
 ### Obsah
-- [Charakterové kľúče](https://github.com/petak23/vzsim/wiki/Charakterov%C3%A9-k%C4%BE%C3%BA%C4%8De)
+- [[Popis jednotlivých prvkov|Charakterové kľúče]]
+  * [[Návestidlá]]
+  * [[Výhybky]]
+  * [[Staničná koľaj]]
+  * [[Úseky]]
+  * [[Úsek autobloku]]
+  * [[Úsek so samostatnou predzvesťou]]
+  * [[Odkazy na prvky]]
+  * [[Priecestie]]
+  * [[Staničná budova]]
+  * [[Traťový súhlas]]
+  * [[Miesto zjavenia]]
+  * [[Zadávacia bunka]]
+  * [[Tupík]]
+- [[Popis vlakových ciest]]
+- [[Popis dát vlakov]]
