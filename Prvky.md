@@ -1,8 +1,34 @@
+Tento článok popisuje jednotlivé prvky, z ktorých sa skladá simulácia.
+
+Niekoľko vysvetliviek na úvod:
+
+### Smer
+pre simuláciu sa berie smer nasledovne: **1: ->** | **2: <-**
+
+### Cesta
+Ak je spomenutá jedná sa o postupnosť troch čísel podľa numerickej klávesnice.
+
+|č1|č2|č3|
+|--|--|--|
+| 7| 8| 9|
+| 4| 5| 6|
+| 1| 2| 3|
+
+Napríklad cesta 459 bude graficky vyzerať: ![cesta 459](http://vzsim.echo-msz.eu/images/Cesta459-priklad.png)
+
+> POZOR!!! Cesta musí byť zadaná pre smer z ľava do prava a teda **459** nie ~~954~~
+
+Špeciálna cesta je cesta 852 alebo 258 táto sa zadáva podľa naväzujúcich prvkov.
+
+Prípad použitia cesty **258**:  ![cesta 258](http://vzsim.echo-msz.eu/images/Cesta258-priklad.png)  Prípad použitia cesty **852**:  ![cesta 852](http://vzsim.echo-msz.eu/images/Cesta852-priklad.png)
+
+### Tabuľka prvkov
+
 |Kľúč|xs|y   |c[0]|c[1]|c[2]|c[3]|dl  |n[0]|n[1]|sm   |sl|odk|
 |----|--|----|----|----|----|----|----|----|----|-----|--|---|
-|[UB](https://github.com/petak23/vzsim/wiki/Charakterov%C3%A9-k%C4%BE%C3%BA%C4%8De#ub--nerozvetven%C3%BD-%C3%BAsek-vstanici-na-ktorom-nekon%C4%8D%C3%AD-%C5%BEiadna-cesta)  |xs|    |c   |    |    |    |dl  |pp  |vú  |     |  |odk|
-|[MB](https://github.com/petak23/vzsim/wiki/Charakterov%C3%A9-k%C4%BE%C3%BA%C4%8De#mb--ako-ub-ale-v-medzistani%C4%8Dnom-%C3%BAseku)  |xs|pts |c   |    |cts |    |dl  |pp  |vú  |zast.|  |odk|
-|[KB](https://github.com/petak23/vzsim/wiki/Charakterov%C3%A9-k%C4%BE%C3%BA%C4%8De#kb--ako-ub-ale-kon%C4%8D%C3%AD-vl-cesta-v-stanici)  |xs|pts |c   |cts |czb |pr_v|dl  |pp  |vú  |sts  |  |odk|
+|[UB](https://github.com/petak23/vzsim/wiki/%C3%9Aseky)  |xs|    |c   |    |    |    |dl  |pp  |vú  |     |  |odk|
+|[MB](https://github.com/petak23/vzsim/wiki/%C3%9Aseky)  |xs|pts |c   |cts |    |    |dl  |pp  |vú  |zast.|  |odk|
+|[KB](https://github.com/petak23/vzsim/wiki/%C3%9Aseky)  |xs|pts |c   |cts |czb |pr_v|dl  |pp  |vú  |sts  |  |odk|
 |UO  |xs|    |c   |    |    |    |    |cs1 |cs2 |po   |  |   | 
 |MO  |xs|    |c   |    |    |    |    |cs1 |cs2 |po   |  |   |
 |[NH](https://github.com/petak23/vzsim/wiki/N%C3%A1vestidl%C3%A1)  |xs|crc |csn |cpn |czb |ckc |vmax|typ |    |sm   |po|   |
@@ -19,24 +45,11 @@
 |SB  |xs|    |sm1 |sm2 |sm3 |sm4 |    |tmin|pts |sm   |  |   |
 |MZ  |xs|pts |cts |    |czb |    |dlfi|typ |csb |sm   |  |   |
 
-### **UB** – nerozvetvený úsek, v stanici na ktorom nekončí žiadna cesta
-- c – cesta-3x4bity
-- dl – dĺžka úseku
-- pp – príznak priecestia ( číslo PZZ – je pribl. úsek)
-- vú – vmax úseku.
-- odk – väzba na odkazy ( 1 – áno ) ak je väzba na výhybku tak č. cesty daný bit=1
+### [**UB** – nerozvetvený úsek v stanici, na ktorom nekončí žiadna cesta](https://github.com/petak23/vzsim/wiki/%C3%9Aseky)
 
-### **MB** – ako UB, ale v medzistaničnom úseku
-- pts – por. číslo bitu v LI v TS{c[3]}
-- cts – číslo TS, ktoré sa viaže k tomuto úseku
-- pp – pp ako UB
-- zast – ak zast tak horné 4 bity smer
+### [**KB** – nerozvetvený úsek v stanici, na ktorom končí vlaková alebo posunová cesta v stanici](https://github.com/petak23/vzsim/wiki/%C3%9Aseky)
 
-### **KB** – ako UB, ale končí vl, cesta v stanici
-- czb – poloha ZB
-- pp – ako UB
-- pts,cts – ako MB ale pts=1 vždy
-- sts – smer platnosti KB, ak 0 tak len pos. cesty.
+### [**MB** – nerozvetvený úsek v medzistaničnom úseku](https://github.com/petak23/vzsim/wiki/%C3%9Aseky)
 
 ### **UO** – grafické pole bez významu
 - c – cesta
