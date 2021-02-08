@@ -5,7 +5,7 @@ Vitajte na stránke dokumentácie k simulátoru zabezpečovacieho zariadenia
 Táto stránka tvorí rozcestník k ďalším stránkam a preto je tu:
 
 ### Obsah
-- [[Popis jednotlivých prvkov|Charakterové kľúče]]
+- [[Popis jednotlivých prvkov|Prvky]]
   * [[Návestidlá]]
   * [[Výhybky]]
   * [[Staničná koľaj]]
