@@ -1,8 +1,8 @@
-|Kľúč|xs|y   |c[0]|c[1]|c[2]|c[3]|dl  |n[0]|n[1]|sm   |sl|odk|
-|----|--|----|----|----|----|----|----|----|----|-----|--|---|
-|VN  |xs|    |c1  |c2  |sv  |    |dl  |v2  |v1  |pol  |  |odk|
+|id|Kľúč|xs|y   |c[0]|c[1]|c[2]|c[3]|dl  |n[0]|n[1]|sm   |sl|odk|
+|--|----|--|----|----|----|----|----|----|----|----|-----|--|---|
+|16|VN  |xs|    |c1  |c2  |sv  |    |dl  |v2  |v1  |pol  |  |odk|
 
-### **VN** – výhybky
+### VN - 16 – výhybky
 - **c[0], c[1]** (_c1, c2_) – cesty: bit 0-11 3x4 bity cesta podľa num. klávesnice
 - **c[2]** - (_sv_) - spolupracujúca výhybka jej xs
 - **dl** – dĺžka úseku
