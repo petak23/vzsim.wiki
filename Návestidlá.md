@@ -1,9 +1,9 @@
-|Kľúč|xs|y   |c[0]|c[1]|c[2]|c[3]|dl  |n[0]|n[1]|sm   |sl|odk|
-|----|--|----|----|----|----|----|----|----|----|-----|--|---|
-|NH  |xs|crc |csn |cpn |czb |ckc |vmax|typ |    |sm   |po|   |
-|NE  |xs|crc |csn |cpn |    |ckc |    |    |    |sm   |po|   |
+|id|Kľúč|xs|y   |c[0]|c[1]|c[2]|c[3]|dl  |n[0]|n[1]|sm   |sl|odk|
+|--|----|--|----|----|----|----|----|----|----|----|-----|--|---|
+|06|NH  |xs|crc |csn |cpn |czb |ckc |vmax|typ |    |sm   |po|   |
+|08|NE  |xs|crc |csn |cpn |    |ckc |    |    |    |sm   |po|   |
 
-### **NH, NE** – návestidlo hlavné, zriaďovacie
+### NH - 06, NE - 08 – návestidlo hlavné, zriaďovacie
 - **c[0]** (_csn_) – odkaz v smere návestidla
 - **c[1]** (_cpn_) – odkaz proti smeru návestidla
 - **c[2]** (_czb_) – číslo ZB, pre odchodové číslo staničnej koľaje KS
