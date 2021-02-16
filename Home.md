@@ -19,5 +19,6 @@ Táto stránka tvorí rozcestník k ďalším stránkam a preto je tu:
   * [[Miesto zjavenia]]
   * [[Zadávacia bunka]]
   * [[Tupík]]
+- [[Stavy prvkov]]
 - [[Popis vlakových ciest]]
 - [[Popis dát vlakov]]
