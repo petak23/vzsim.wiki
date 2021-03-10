@@ -27,23 +27,23 @@ Prípad použitia cesty **258**:  ![cesta 258](http://vzsim.echo-msz.eu/images/C
 |Kľúč|xs|y   |c[0]|c[1]|c[2]|c[3]|dl  |n[0]|n[1]|sm   |ts |sl|odk|
 |----|--|----|----|----|----|----|----|----|----|-----|---|--|---|
 |[UB](https://github.com/petak23/vzsim/wiki/%C3%9Aseky)  |xs|    |c   |    |    |    |dl  |pp  |vú  |     |   |  |odk|
-|[MB](https://github.com/petak23/vzsim/wiki/%C3%9Aseky)  |xs|pts |c   |~~cts~~ |    |    |dl  |pp  |vú  |zast.|cts|  |odk|
-|[KB](https://github.com/petak23/vzsim/wiki/%C3%9Aseky)  |xs|pts |c   |~~cts~~ |czb |pr_v|dl  |pp  |vú  |sts  |cts|  |odk|
+|[MB](https://github.com/petak23/vzsim/wiki/%C3%9Aseky)  |xs|pts |c   |    |    |    |dl  |pp  |vú  |zast.|cts|  |odk|
+|[KB](https://github.com/petak23/vzsim/wiki/%C3%9Aseky)  |xs|pts |c   |    |czb |pr_v|dl  |pp  |vú  |sts  |cts|  |odk|
 |UO  |xs|    |c   |    |    |    |    |cs1 |cs2 |po   |   |  |   | 
 |MO  |xs|    |c   |    |    |    |    |cs1 |cs2 |po   |   |  |   |
 |[NH](https://github.com/petak23/vzsim/wiki/N%C3%A1vestidl%C3%A1)  |xs|crc |csn |cpn |czb |ckc |vmax|typ |    |sm   |   |po|   |
 |[NE](https://github.com/petak23/vzsim/wiki/N%C3%A1vestidl%C3%A1)  |xs|crc |csn |cpn |    |ckc |    |    |    |sm   |   |po|   |
 |UP  |xs|    |cs1 |cs2 |    |T1  |dl  |    |vú  |sm   |   |  |odk|
-|MP  |xs|pts |cs1 |cs2 |~~cts~~ |T1  |dl  |    |vú  |sm   |cts|  |odk|
-|MA  |xs|pts |prs |vyst|~~cts~~ |    |dl  |pp  |vú  |sm+z |cts|  |odk|
-|MR  |xs|pts |    |    |~~cts~~ |    |dl  |pp  |vú  |zast.|cts|  |odk|
+|MP  |xs|pts |cs1 |cs2 |    |T1  |dl  |    |vú  |sm   |cts|  |odk|
+|MA  |xs|pts |prs |vyst|    |    |dl  |pp  |vú  |sm+z |cts|  |odk|
+|MR  |xs|pts |    |    |    |    |dl  |pp  |vú  |zast.|cts|  |odk|
 |[KS](https://github.com/petak23/vzsim/wiki/Stani%C4%8Dn%C3%A1-ko%C4%BEaj)  |xs|stav|kk  |csv |csb |pr_v|dl  |no  |vú  |n    |   |  |odk|
 |UU  |xs|    |c   |    |    |    |    |    |    |kn   |   |  |   |
 |[VN](https://github.com/petak23/vzsim/wiki/V%C3%BDhybky)  |xs|    |c1  |c2  |sv  |    |dl  |v2  |v1  |pol  |   |  |odk|
 |ZB  |xs|    |vl1 |vl2 |vl3 |ca_v|czbp|cs1 |cs2 |smr  |   |  |   |
 |TS  |xs|    |    |    |VT  |pr_v|blok|pAB |vid |sm   |   |  |   |
 |SB  |xs|    |sm1 |sm2 |sm3 |sm4 |    |tmin|pts |sm   |   |  |   |
-|MZ  |xs|pts |~~cts~~ |    |czb |    |dlfi|typ |csb |sm   |cts|  |   |
+|MZ  |xs|pts |    |    |czb |    |dlfi|typ |csb |sm   |cts|  |   |
 
 ### [**UB** – nerozvetvený úsek v stanici, na ktorom nekončí žiadna cesta](https://github.com/petak23/vzsim/wiki/%C3%9Aseky)
 
