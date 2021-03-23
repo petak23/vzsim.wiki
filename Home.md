@@ -22,3 +22,4 @@ Táto stránka tvorí rozcestník k ďalším stránkam a preto je tu:
 - [[Stavy prvkov]]
 - [[Popis vlakových ciest]]
 - [[Popis dát vlakov]]
+- [[Popis dát v $emit pre udalosť "udalost"]]
