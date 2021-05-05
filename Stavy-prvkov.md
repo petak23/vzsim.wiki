@@ -10,5 +10,5 @@
 |  6 | Rušenie vlakovej c. |
 |----|---------------------|
 | 35 | Obsadená KS + vlak s odchodom o viac ako 180 s => 3 + 32|
-| 67 | Obsadená KS + vlak s odchodom o 180 .. 60 s => 3 + 62|
+| 67 | Obsadená KS + vlak s odchodom o 180 .. 60 s => 3 + 64|
 |131 | Obsadená KS + vlak s odchodom o menej ako 60 s => 3 + 128|
