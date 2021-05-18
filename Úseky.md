@@ -2,7 +2,7 @@
 |--|----|--|----|----|----|----|----|----|----|----|-----|---|--|---|
 |01|UB  |xs|    |c   |    |    |    |dl  |pp  |vú  |     |   |  |odk|
 |03|KB  |xs|pts |c   |    |czb |pr_v|dl  |pp  |vú  |sts  |cts|  |odk|
-|02|MB  |xs|pts |c   |    |    |    |dl  |pp  |vú  |zast.|cts|  |odk|
+|02|MB  |xs|pts |c   |    |    |pr_v|dl  |pp  |vú  |zast.|cts|  |odk|
 
 ### **UB** - 01
 
@@ -18,27 +18,31 @@ nerozvetvený úsek v stanici, na ktorom nekončí žiadna cesta.
 
 nerozvetvený úsek v stanici, na ktorom končí vlaková alebo posunová cesta v stanici.
 
+- **y** (_pts_) – por. číslo bitu v LI v TS{c[3]} vždy = 1
 - **c[0]** (_c_) – cesta-3x4bity
+- **c[2]** (_czb_) – poloha ZB
+- **c[3]** (_pr_v_) – číslo vlaku na koľaji
 - **dl** – dĺžka úseku
 - **n[0]** (_pp_) – príznak priecestia ( číslo PZZ – je pribl. úsek)
 - **n[1]** (_vú_) – vmax úseku.
-- **odk** – väzba na odkazy: ak je väzba tak je tam reťazec: xs1|xs2|xs3|... xs1,xs2... súradnice odkazov
-- **c[2]** (_czb_) – poloha ZB
-- **y** (_pts_) – por. číslo bitu v LI v TS{c[3]} vždy = 1
-- **c[1]** ~~(_cts_) – číslo TS, ktoré sa viaže k tomuto úseku~~
 - **sm** (_sts_) – smer platnosti KB, ak 0 tak len pos. cesty
 - **ts** (_cts_) – číslo TS, ktoré sa viaže k tomuto úseku
+- **odk** – väzba na odkazy: ak je väzba tak je tam reťazec: xs1|xs2|xs3|... xs1,xs2... súradnice odkazov
+
+
 
 ### **MB** - 02
 
 nerozvetvený úsek v medzistaničnom úseku
 
+- **y** (_pts_) – por. číslo bitu v LI v TS{c[3]}
 - **c[0]** (_c_) – cesta-3x4bity
+- **c[3]** (_pr_v_) – číslo vlaku na koľaji
 - **dl** – dĺžka úseku
 - **n[0]** (_pp_) – príznak priecestia ( číslo PZZ – je pribl. úsek)
 - **n[1]** (_vú_) – vmax úseku.
-- **odk** – väzba na odkazy: ak je väzba tak je tam reťazec: xs1|xs2|xs3|... xs1,xs2... súradnice odkazov
-- **y** (_pts_) – por. číslo bitu v LI v TS{c[3]}
-- **c[1]** ~~(_cts_) – číslo TS, ktoré sa viaže k tomuto úseku~~
 - **sm** (_zast_) – ak zast tak horné 4 bity smer
 - **ts** (_cts_) – číslo TS, ktoré sa viaže k tomuto úseku
+- **odk** – väzba na odkazy: ak je väzba tak je tam reťazec: xs1|xs2|xs3|... xs1,xs2... súradnice odkazov
+
+
