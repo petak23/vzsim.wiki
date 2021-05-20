@@ -37,7 +37,7 @@ Prípad použitia cesty **258**:  ![cesta 258](http://vzsim.echo-msz.eu/images/C
 |MP  |xs|pts |cs1 |cs2 |    |T1  |dl  |    |vú  |sm   |cts|  |odk|
 |MA  |xs|pts |prs |vyst|    |    |dl  |pp  |vú  |sm+z |cts|  |odk|
 |MR  |xs|pts |    |    |    |    |dl  |pp  |vú  |zast.|cts|  |odk|
-|[KS](https://github.com/petak23/vzsim/wiki/Stani%C4%8Dn%C3%A1-ko%C4%BEaj)  |xs|stav|kk  |csv |csb |pr_v|dl  |no  |vú  |n    |   |  |odk|
+|[KS](https://github.com/petak23/vzsim/wiki/Stani%C4%8Dn%C3%A1-ko%C4%BEaj)  |xs|stav|pr_v|csv |csb |    |dl  |kk  |vú  |n    |   |  |odk|
 |UU  |xs|    |c   |    |    |    |    |    |    |kn   |   |  |   |
 |[VN](https://github.com/petak23/vzsim/wiki/V%C3%BDhybky)  |xs|    |c1  |c2  |sv  |    |dl  |v2  |v1  |pol  |   |  |odk|
 |ZB  |xs|    |vl1 |vl2 |vl3 |ca_v|czbp|cs1 |cs2 |smr  |   |  |   |
