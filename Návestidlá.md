@@ -6,7 +6,7 @@
 ### NH - 06, NE - 08 – návestidlo hlavné, zriaďovacie
 - **c[0]** (_csn_) – odkaz v smere návestidla
 - **c[1]** (_cpn_) – odkaz proti smeru návestidla
-- **c[2]** (_czb_) – číslo ZB, pre odchodové číslo staničnej koľaje KS
+- **c[2]** (_czb_) – číslo ZB
 - **c[3]** (_ckc_) – číslo konca cesty
 - **y** (_crc_) – dĺžka rušenia cesty
 - **n[0]** (_typ_) – typ cesty
